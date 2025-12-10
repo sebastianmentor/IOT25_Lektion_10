@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "author": "Stefan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -14.54, "left": 119.21, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -79.22,
+      "left": 175.84,
+      "attrs": { "color": "red", "label": "2" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -143.69,
+      "left": 198.44,
+      "rotate": 180,
+      "attrs": { "color": "green", "bounce": "1" }
+    }
+  ],
+  "connections": [
+    [ "led2:A", "uno:10", "orange", [ "v-2", "h28", "v16.83", "h89.77" ] ],
+    [ "led2:C", "uno:GND.2", "black", [ "v1", "h-107.96", "v112.54", "h-1.59", "v100.64" ] ],
+    [ "uno:GND.3", "btn1:1.r", "black", [ "h-214.6", "v-270.61" ] ],
+    [ "btn1:2.l", "uno:9", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
